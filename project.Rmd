@@ -26,7 +26,7 @@ library(ggsurvfit)
 # Code used to pull API commented out as data already pulled and stored as CSV
 
 # Set your TMDB API key as an environment variable
-## Sys.setenv(TMDB_API_KEY = "44ffdf26ab2b12e655fda7af52ec833b")
+## Sys.setenv(TMDB_API_KEY = "[INSERT KEY HERE]")
 ## api_key <- Sys.getenv("TMDB_API_KEY")
 
 # Function to get movie IDs for a given year
